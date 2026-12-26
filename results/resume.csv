@@ -1,0 +1,4 @@
+scenario,attente_moyenne_min,attente_moyenne_min_ecart_type,taux_abandon,taux_abandon_ecart_type,profit_par_taxi_DH,profit_par_taxi_DH_ecart_type,remplissage_moyen,remplissage_moyen_ecart_type,passagers_servis,passagers_servis_ecart_type,trajets_a_vide,trajets_a_vide_ecart_type
+1 · Règle actuelle (départ à 6),26.81,1.26,31.64,3.38,1051.6,56.18,6.0,0.0,612.77,35.28,0,0.0
+2 · Négociation + Contract Net,26.57,1.36,17.13,2.16,1342.37,65.55,5.25,0.05,748.77,32.73,14.03,3.15
+3 · + Q-learning (quand négocier),26.47,1.32,16.84,1.95,1355.1,64.49,5.17,0.05,753.9,32.49,13.4,2.81
